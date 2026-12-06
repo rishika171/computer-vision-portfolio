@@ -30,7 +30,7 @@ python main.py
 
 ## Results
 ### Image inspection
-![Image Inspection] (outputs\image_inspection.png)
+![Image Inspection](outputs\image_inspection.png)
 
 ### Original Image
-![Original Image] (outputs\original_image.png)
+![Original Image](outputs\original_image.png)
