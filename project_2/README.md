@@ -17,7 +17,7 @@ To explore fundamentals of image processing techniques using OpenCV and implemen
 -OpenCV
 -NumPy
 -Matplotlib
--FastAPI
+
 
 ## Installation
 Install the required libraries;
